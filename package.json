@@ -1,0 +1,22 @@
+{
+  "name": "pract-arquitectura-limpia",
+  "version": "1.0.0",
+  "description": "Practica de arquitecturas limpia",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index",
+    "dev": "node --env-file .env --watch index"
+  },
+  "keywords": [],
+  "author": "Ordoñez Maximiliano Exequiel",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.2.1",
+    "morgan": "^1.10.1"
+  }
+}
